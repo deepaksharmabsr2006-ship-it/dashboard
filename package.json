@@ -1,0 +1,20 @@
+{
+  "name": "sales-analytics-dashboard",
+  "version": "2.4.0",
+  "description": "Executive 3D Sales & Revenue Analytics Dashboard with Live Supabase Integration",
+  "main": "index.html",
+  "scripts": {
+    "start": "python serve.py"
+  },
+  "keywords": [
+    "dashboard",
+    "analytics",
+    "sales",
+    "supabase",
+    "threejs",
+    "chartjs",
+    "revenue"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache & scratch
+__pycache__/
+*.py[cod]
+*$py.class
+analyze_supabase.py
+generate_real_js.py
+build_real_bundle.py
+
+# Local logs
+*.log
+.system_generated/
